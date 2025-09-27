@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+training_poc_env/
+training_env_312/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files
+first_test_run_poc.zip
+cvat_data/
+yolo_dataset/
+
+# YOLO Training Outputs
+skydiving_yolo/
+runs/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Model files
+*.pth
+*.pt
+*.onnx
+*.h5
+*.weights
+*.engine
+
+# Logs
+*.log
+logs/
+tensorboard/
+
+# Large files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.tar.gz
+*.rar
+
+# Requirements backup
+requirements_backup.txt
